@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+     <style type="text/tailwindcss">
+    @import "tailwindcss"; 
+
+    @layer base {
+      :root {
+        @apply text-sm;
+        line-height: 1.6;
+      }
+
+
+      h1 {
+        @apply font-bold text-white text-5xl mb-4
+      }
+      
+      h2, h3, h4 {
+        @apply font-bold text-center
+      }
+      p { @apply mb-2 }
+
+      button {
+        @apply rounded-md  p-2 m-6 text-sm cursor-help 
+      }
+      details {
+        @apply my-4
+      }
+
+     
+
+      summary {
+        @apply py-1 text-base text-white font-bold
+      }
+
+      ol {
+        @apply list-decimal list-outside ml-6 mb-4
+      }
+      
+      kbd, code, a {
+        @apply text-blue-800
+      }
+
+      a {
+        @apply border-b-1 
+      }
+
+      input {
+        @apply border-1 px-2 rounded-md font-sans text-center block mx-auto
+      }
+
+      label {
+        @apply  text-center block mx-auto my-2
+      }
+
+      hr {
+        @apply my-3
+      }
+    }
+  </style>
+
+    <title>FRIO TIBIO CALIENTE</title>
+</head>
+<body class="container w-4/5 mx-auto  bg-linear-to-r from-cyan-200  to-cyan-50  " >
+
+    <header class="bg-[length:100%_100%] mb-8 border-dashed border-3 border-cyan-900 rounded-3xl mt-1  overflow-hidden   bg-[url(imagenes/retulo.png)] bg-center bg-no-repeat flex items-center justify-center 
+    
+       min-h-[90px]  min-h-[80px] py-4 px-4 sm:border-8 bg-[length:100%_100%]  sm:pr-16 md:py-8 lg:w-full  lg:border-[15px] lg:min-h-[150px] lg:border-[15px] 
+      
+       overflow-hidden lg:rounded-[60px] lg:min-h-[200px] lg:py-24 lg:w-[98%] lg:max-w-[1800px]       ">
+       
+
+        
+        <h1 class=" relative z-10 text-center text-4xl text-cyan-900 font-black sm:text-5xl text-center  text-cyan-900  font-black text-sm  sm:text-3xl md:text-5xl"
+        
+         style="-webkit-text-stroke: 2px white; paint-order: stroke fill;" >FRIO TIBIO CALIENTE</h1>
+
+
+
+    </header>
+
+    <main>
+    <details class="mb-20 ml-5">
+            <summary class="  bg-linear-to-r from-cyan-400  to-cyan-200  text-cyan-700 font-black rounded-2xl text-xs sm:text-sm  md:text-sm lg:pt-5 pb-3 lg:text-xl " >Frío Tibio caliente...Adivinar número </summary>
+
+            <p class="ml-2">
+              Completar el ejercicio del enlace: <a href="#" target="_blank"> Frio Tibio Caliente</a>
+            </p>   
+
+
+   </details>
+
+    <div class=" w-5/6 border-green-700 rounded-3xl mx-auto  bg-linear-to-l from-green-200  to-green-50  text-xs   p-2 border-4  sm:text-sm " >
+
+
+    <form onsubmit="revisar(event)"  novalidate>
+        <p>
+            <label class="text-green-700 font-bold lg:text-xl  " for="numero">Escribe un número entre 1 y 500:</label>
+            <input class="border border-solid border-green-600 font-bold text-green-600" id='numero' type='number' min="1" max="500" required>
+        </p>
+        <p class="text-center" id="bot">
+            <button class=" border border-solid border-green-600 bg-green-300 text-green-900 font-bold"  id='adivinar'  type='submit'>❓Adivinar </button>
+        </p>
+    </form>
+
+    <p id="resultado" class="text-center text-xs lg:text-xl"></p>
+
+       
+    </div>
+
+
+    </main>
+
+    <footer ></footer>
+     
+<script src="js/tibio.js"></script>
+     
+</body>
+</html>
